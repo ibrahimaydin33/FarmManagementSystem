@@ -1,0 +1,10 @@
+C:\Users\ibrah\source\repos\FarmManagementSystem\FarmManagementSystem\obj\Debug\FarmManagementSystem.csproj.AssemblyReference.cache
+C:\Users\ibrah\source\repos\FarmManagementSystem\FarmManagementSystem\obj\Debug\FarmManagementSystem.Form1.resources
+C:\Users\ibrah\source\repos\FarmManagementSystem\FarmManagementSystem\obj\Debug\FarmManagementSystem.Properties.Resources.resources
+C:\Users\ibrah\source\repos\FarmManagementSystem\FarmManagementSystem\obj\Debug\FarmManagementSystem.csproj.GenerateResource.cache
+C:\Users\ibrah\source\repos\FarmManagementSystem\FarmManagementSystem\obj\Debug\FarmManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\ibrah\source\repos\FarmManagementSystem\FarmManagementSystem\bin\Debug\FarmManagementSystem.exe.config
+C:\Users\ibrah\source\repos\FarmManagementSystem\FarmManagementSystem\bin\Debug\FarmManagementSystem.exe
+C:\Users\ibrah\source\repos\FarmManagementSystem\FarmManagementSystem\bin\Debug\FarmManagementSystem.pdb
+C:\Users\ibrah\source\repos\FarmManagementSystem\FarmManagementSystem\obj\Debug\FarmManagementSystem.exe
+C:\Users\ibrah\source\repos\FarmManagementSystem\FarmManagementSystem\obj\Debug\FarmManagementSystem.pdb
